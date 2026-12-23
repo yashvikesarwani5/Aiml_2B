@@ -21,7 +21,7 @@ class Student {
 }
 
 let s1 = new Student(101, "Yashvi", 85);
-let s2 = new Student(102, "Riya", 35);
+let s2 = new Student(102, "Priyanka", 35);
 let s3 = new Student(103, "Ananya", 72);
 
 s1.displayResult();
