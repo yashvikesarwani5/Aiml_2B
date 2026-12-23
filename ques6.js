@@ -12,7 +12,7 @@ class Person {
     }
 
     static displayCount() {
-        console.log("total persons:", Person.count);
+        console.log("total persons", Person.count);
     }
 }
 class Doctor extends Person {
