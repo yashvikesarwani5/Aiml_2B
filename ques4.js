@@ -32,7 +32,7 @@ class Electronics extends Product {
 let p1 = new Product(1, "Laptop", 50000);
 let p2 = new Product(2, "Mobile", 30000);
 p1.display();
-console.log("Discounted Price:", p1.getDiscountedPrice(10));
+console.log("Discounted Price", p1.getDiscountedPrice(10));
 let e1 = new Electronics(3, "TV", 40000, 2);
 e1.display();
 Product.compareProducts(p1, p2);
