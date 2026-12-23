@@ -20,7 +20,7 @@ app.post('/students', (req, res) => {
     };
     students.push(newStudent);
     res.status(201).json({
-        message: "Student added successfully",
+        message: "Student added successfull",
         student: newStudent
     });
 });
