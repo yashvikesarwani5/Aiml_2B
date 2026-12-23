@@ -14,7 +14,7 @@ const schema = buildSchema(`
 
 const root = {
     hello: () => "Hello GraphQL!",
-    student: () => "My name is Rahul"
+    student: () => "My name is Yashvi"
 };
 
 app.use('/graphql', graphqlHTTP({
