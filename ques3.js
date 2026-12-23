@@ -21,7 +21,7 @@ class manager extends employee {
     }
 }
 
-let emp = new employee(101, "rahul", 30000);
+let emp = new employee(101, "Priyanshi", 30000);
 let mgr = new manager(102, "priya", 50000, 10000);
 
 console.log("employee salary:", emp.calculatesalary());
