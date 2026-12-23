@@ -20,7 +20,7 @@ class bankAccount {
         }
     }
     displayBalance() {
-        console.log("account No:", this.accountNo);
+        console.log("account No", this.accountNo);
         console.log("holder Name:", this.holderName);
         console.log("balance:", this.balance);
     }
