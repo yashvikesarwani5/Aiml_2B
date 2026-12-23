@@ -8,7 +8,7 @@ class Vehicle {
     return 0;
     }
     static platformName() {
-    console.log("Booking Platform: QuickRide");
+    console.log("Booking Platform QuickRide");
     }
 }
 class Car extends Vehicle {
