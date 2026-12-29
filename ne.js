@@ -17,9 +17,9 @@ class Product {
     display() {
         console.log("Product ID", this.productId);
         console.log("Product Name", this.productName);
-        console.log("Price:", this.price);
-        console.log("Quantity:", this.quantity);
-        console.log("Total Price:", this.totalPrice());
+        console.log("Price", this.price);
+        console.log("Quantity", this.quantity);
+        console.log("Total Price", this.totalPrice());
     }
 }
 
