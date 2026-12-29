@@ -13,5 +13,5 @@ myEmitter.on('exit', () => {
     console.log('Exit event triggered.');
 });
 clearScreenDown
-myEmitter.emit('greet', 'Mohit');
+myEmitter.emit('greet', 'Yashvi');
 myEmitter.emit('exit');
