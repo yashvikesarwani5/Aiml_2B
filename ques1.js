@@ -20,8 +20,8 @@ class Student {
     }
 }
 
-let s1 = new Student(10, "Yashvi", 85);
-let s2 = new Student(12, "Yashdeep", 35);
+let s1 = new Student(10, "Yashvi", 65);
+let s2 = new Student(12, "Yashdeep", 3);
 let s3 = new Student(13, "Palak", 72);
 
 s1.displayResult();
