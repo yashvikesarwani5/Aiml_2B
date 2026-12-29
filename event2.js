@@ -12,5 +12,5 @@ myEmitter.on("delivery", (item) => {
     console.log(`Your ${item} has been delivered.`);
 });
 
-myEmitter.emit("order", "Pizza");
+myEmitter.emit("order", "Burger");
 myEmitter.emit("delivery","pizza")
