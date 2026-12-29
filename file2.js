@@ -10,5 +10,5 @@ button.on('mouseover', () => {
     console.log('Mouse is over the button');
 });
 
-button.emit('click', 'Mohit');
+button.emit('click', 'Yashvi');
 button.emit('mouseover');
