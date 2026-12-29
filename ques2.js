@@ -21,8 +21,8 @@ class bankAccount {
     }
     displayBalance() {
         console.log("account No", this.accountNo);
-        console.log("holder Name:", this.holderName);
-        console.log("balance:", this.balance);
+        console.log("holder Name", this.holderName);
+        console.log("balance", this.balance);
     }
 }
 let a1 = new bankAccount(101, "Yashvi", 5000);
