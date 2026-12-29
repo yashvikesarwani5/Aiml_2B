@@ -7,8 +7,8 @@ let student = {
     display: function() {
         console.log("name:", this.name);
         console.log("rollno:", this.rollno);
-        console.log("course:", this.course);
-        console.log("marks:", this.marks);
+        console.log("course", this.course);
+        console.log("marks", this.marks);
     }
 };
 
