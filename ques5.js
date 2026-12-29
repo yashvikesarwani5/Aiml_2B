@@ -28,7 +28,7 @@ class Bike extends Vehicle {
     }
 }
 Vehicle.platformName();
-let car = new Car("car101", "rahul", 20);
+let car = new Car("car101", "Yashvi", 20);
 let bike = new Bike("bike202", "amit", 15);
 console.log("car fare: rs." + car.calculateFare());
 console.log("bike fare: rs." + bike.calculateFare());
