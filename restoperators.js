@@ -8,7 +8,7 @@ let sum = (...numbers) => {
     return total;
 };
 
-console.log(sum(10, 20, 30, 40));
+console.log(sum(20, 20, 30, 40));
 
 function sum (value){
     let total = 0

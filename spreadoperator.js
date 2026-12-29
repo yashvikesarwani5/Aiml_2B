@@ -8,6 +8,6 @@ function sum(...value) {
     console.log(sum);
 }
 
-let arr = [10, 20, 30, 40];
+let arr = [10, 2, 30, 40];
 
 sum(...arr);
