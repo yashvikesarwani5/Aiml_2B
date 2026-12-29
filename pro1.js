@@ -17,7 +17,7 @@ student.addEventListener("studentLogout", function(event) {
 student.dispatchEvent(new CustomEvent("studentRegistered", {
     detail: {
         name: "Yashvi",
-        rollNo: 108
+        rollNo: 229
     }
 }));
 
