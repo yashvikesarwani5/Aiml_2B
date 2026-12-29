@@ -4,7 +4,7 @@ fs.writeFile("std.txt", "Name: Deepanshu", (err) => {
         console.log(err)
     }
     else{
-        console.log("File created successfully")
+        console.log("File successfully")
     }
 })
 
