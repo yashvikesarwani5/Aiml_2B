@@ -12,5 +12,5 @@ myEmitter.on("exit", () => {
     console.log("Exiting the program...");
 });
 
-myEmitter.emit("greet", "Saumya");
+myEmitter.emit("greet", "Yashvi");
 myEmitter.emit("exit");
