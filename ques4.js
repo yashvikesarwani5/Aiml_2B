@@ -29,7 +29,7 @@ class Electronics extends Product {
         console.log(this.warranty + " years warranty");
     }
 }
-let p1 = new Product(1, "Laptop", 50000);
+let p1 = new Product(1, "Lapto", 50000);
 let p2 = new Product(2, "Mobile", 30000);
 p1.display();
 console.log("Discounted Price", p1.getDiscountedPrice(10));
