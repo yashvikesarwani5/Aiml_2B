@@ -13,4 +13,4 @@ myEmitter.on("delivery", (item) => {
 });
 
 myEmitter.emit("order", "Burger");
-myEmitter.emit("delivery","pizza")
+myEmitter.emit("delivery","Burger")
