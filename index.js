@@ -13,7 +13,7 @@ const schema = buildSchema(`
 `);
 
 const root = {
-    hello: () => "Hello GraphQL!",
+    hello: () => "Hello",
     student: () => "My name is Yashvi"
 };
 
