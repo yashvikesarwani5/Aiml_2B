@@ -50,6 +50,6 @@ class Student {
     }
 }
 
-const student1 = new Student("Yashvi", 201001);
+const student1 = new Student("Yashvi", 211006);
 
 student1.display();
