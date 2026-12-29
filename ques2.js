@@ -26,7 +26,7 @@ class bankAccount {
     }
 }
 let a1 = new bankAccount(101, "Yashvi", 5000);
-let a2 = new bankAccount(102, "Riya", 3000);
+let a2 = new bankAccount(102, "Yashdeep", 3000);
 a1.deposit(100);
 a1.withdraw(200);
 a1.displayBalance();
