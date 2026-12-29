@@ -16,7 +16,7 @@ student.addEventListener("studentLogout", function(event) {
 // Step 3: Trigger Registration Event
 student.dispatchEvent(new CustomEvent("studentRegistered", {
     detail: {
-        name: "Yashvi Kesharwani",
+        name: "Yashvi",
         rollNo: 108
     }
 }));
