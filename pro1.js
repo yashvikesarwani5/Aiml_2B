@@ -24,6 +24,6 @@ student.dispatchEvent(new CustomEvent("studentRegistered", {
 // Step 4: Trigger Logout Event
 student.dispatchEvent(new CustomEvent("studentLogout", {
     detail: {
-        name: "Yashvi Kesharwani"
+        name: "Yashvi"
     }
 }));
